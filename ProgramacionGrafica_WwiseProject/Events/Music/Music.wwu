@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{003D97E1-E0B1-4866-AA33-1CBFC4ADAB18}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Music" ID="{003D97E1-E0B1-4866-AA33-1CBFC4ADAB18}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Music" ID="{E31106D0-DE05-4EF5-8C26-8E3BA9916279}">
+					<ChildrenList>
+						<Action Name="" ID="{B7F78D05-B141-4296-BE2F-B05F1AD53D49}" ShortID="804025877">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MusicSwitch" ID="{CCFEBD96-3C86-4100-A054-2E941D1F7104}" WorkUnitID="{A8EB2DED-CD37-4659-B997-D87B5FBD1998}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

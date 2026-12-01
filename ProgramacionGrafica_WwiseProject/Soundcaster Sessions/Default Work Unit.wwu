@@ -30,6 +30,10 @@
 							<Position X="0" Y="2"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Play_ThunderousSwitch" ID="{AECF1AA6-C82E-4C77-91FA-2A92EFC9F43D}" WorkUnitID="{B2800499-ACEE-48B0-9EB3-67776D16BFA6}"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="UI_ButtonHover" ID="{C87CACD2-BC6D-4F14-8272-72DB36589083}" WorkUnitID="{B328AB21-275B-4D84-AC43-641582CA16A1}"/>
 							<Position X="1" Y="0"/>
 						</Module>
@@ -56,6 +60,10 @@
 						<Module>
 							<ObjectRef Name="Play_Ambient_Switch" ID="{46C12933-B883-4EEB-BEA9-91AFB9E7C3BC}" WorkUnitID="{B2800499-ACEE-48B0-9EB3-67776D16BFA6}"/>
 							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Music" ID="{E31106D0-DE05-4EF5-8C26-8E3BA9916279}" WorkUnitID="{003D97E1-E0B1-4866-AA33-1CBFC4ADAB18}"/>
+							<Position X="3" Y="1"/>
 						</Module>
 					</ModuleList>
 				</SoundcasterSession>

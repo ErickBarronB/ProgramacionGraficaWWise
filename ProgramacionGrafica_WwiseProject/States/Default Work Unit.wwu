@@ -28,6 +28,17 @@
 						</StateGroup>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="MusicStates" ID="{A2E5714B-5183-4CB4-888F-F653C722C925}" ShortID="496327439">
+					<ChildrenList>
+						<StateGroup Name="Music" ID="{2402D3D3-462D-43EA-8B2A-6AB5DD3BF1AC}">
+							<ChildrenList>
+								<State Name="None" ID="{DB7554B8-8C70-4CA9-986A-A3F0B33901B2}"/>
+								<State Name="Investigating" ID="{D2AEC989-2F13-4CF3-A459-13BB21CE3AC9}"/>
+								<State Name="NotInvestigating" ID="{D0B78608-07FE-4A00-8764-C33F74C00D12}"/>
+							</ChildrenList>
+						</StateGroup>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</States>

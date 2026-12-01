@@ -15,6 +15,12 @@
 						<Switch Name="Night" ID="{C78481C5-1C54-491B-ABBE-510715CF8BC7}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="Ambient_StormSwitch" ID="{341B38B6-E206-46F4-A2F2-74F2B0D06CB5}">
+					<ChildrenList>
+						<Switch Name="Thunderous" ID="{D5D86453-60EE-4BAA-A170-9495C7796916}"/>
+						<Switch Name="Thunderless" ID="{C64B742E-5E31-440E-9F56-0CE6C277D1E2}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

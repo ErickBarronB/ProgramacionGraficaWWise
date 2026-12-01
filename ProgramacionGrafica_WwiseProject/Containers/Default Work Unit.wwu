@@ -357,6 +357,252 @@
 								<ActiveSource Name="Thunder" ID="{1F827688-1CA4-40DA-8377-1C1F743BC724}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<SwitchContainer Name="Storm_Switch" ID="{47949B9E-9D8B-4912-AB8F-2754F73F0CC7}" ShortID="272289597">
+							<PropertyList>
+								<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="Thunderless" ID="{C64B742E-5E31-440E-9F56-0CE6C277D1E2}" WorkUnitID="{9F45AC2D-EFA5-42A4-9313-D2FD036F4D66}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="Ambient_StormSwitch" ID="{341B38B6-E206-46F4-A2F2-74F2B0D06CB5}" WorkUnitID="{9F45AC2D-EFA5-42A4-9313-D2FD036F4D66}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<RandomSequenceContainer Name="ThunderClips" ID="{49E86C73-B095-4051-BCDD-C4523468CB7A}" ShortID="968325064">
+									<PropertyList>
+										<Property Name="InitialDelay" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{444998E5-D6F2-4EC7-9D69-02F21F4ED689}">
+														<PropertyList>
+															<Property Name="Max" Type="Real64" Value="10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="10">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{2301AE04-AE81-4E43-9C17-6B165BDC8442}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="45"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambient" ID="{19AD80F2-BA87-41E2-9DEC-6F027E76C3CE}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="Thunder" ID="{A0687ABD-97AC-4D3E-A99F-58B23FCFEF2F}" ShortID="257013975">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Thunder" ID="{313893E4-8EB1-4684-808C-35B807481A4E}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="4.72163"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.64292"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>Thunder.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1052728893"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Thunder" ID="{313893E4-8EB1-4684-808C-35B807481A4E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ThunderFive" ID="{588A7B71-80F8-4D3B-BA34-2A48092BE079}" ShortID="884497628">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ThunderFive" ID="{64B05EFD-EDCA-46AC-88EA-10D5C960F154}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="2.99268"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ThunderFive.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="540500542"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ThunderFive" ID="{64B05EFD-EDCA-46AC-88EA-10D5C960F154}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ThunderFour" ID="{A69A6620-4788-489A-9C07-0C8F3C09D389}" ShortID="562388270">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ThunderFour" ID="{C7189966-97F6-4A31-A50F-B655B113122F}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.37919"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="2.40688"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ThunderFour.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="927466205"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ThunderFour" ID="{C7189966-97F6-4A31-A50F-B655B113122F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ThunderSix" ID="{7E221BFF-A782-47E7-BD56-77721191FEE5}" ShortID="298841353">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ThunderSix" ID="{376CE4B1-5049-45D2-9CDD-261209AFE857}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.50333"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="3.1272"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ThunderSix.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="168707218"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ThunderSix" ID="{376CE4B1-5049-45D2-9CDD-261209AFE857}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ThunderThree" ID="{152BF08E-190F-4C5D-8806-CAC1BF09E962}" ShortID="809747810">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ThunderThree" ID="{95E47140-5894-49E3-967E-6F89E66D6ABA}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.74244"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.99904"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ThunderThree.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="899010104"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ThunderThree" ID="{95E47140-5894-49E3-967E-6F89E66D6ABA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ThunderTwo" ID="{91A6AC4D-3013-4133-9D4D-3369C32C4525}" ShortID="191503124">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ThunderTwo" ID="{5F48909F-1EC2-44AA-B9D8-1590DE03666C}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.44501"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.49643"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ThunderTwo.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="585038593"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ThunderTwo" ID="{5F48909F-1EC2-44AA-B9D8-1590DE03666C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+							</ChildrenList>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="ThunderClips" ID="{49E86C73-B095-4051-BCDD-C4523468CB7A}"/>
+										<PropertyList>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>3.5</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="Thunderous" ID="{D5D86453-60EE-4BAA-A170-9495C7796916}"/>
+										<ItemList>
+											<ItemRef Name="ThunderClips" ID="{49E86C73-B095-4051-BCDD-C4523468CB7A}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Player" ID="{CCF66832-8695-4F8C-8DA2-BFA934D3105B}" ShortID="667574137">
@@ -476,6 +722,13 @@
 						<Folder Name="Footsteps" ID="{F214486E-4532-4641-AB5A-AAD3D24CEA46}" ShortID="609276416">
 							<ChildrenList>
 								<SwitchContainer Name="FootstepsSwitch" ID="{FFC16F9E-0776-49F2-9483-9CAE221C31DB}" ShortID="1069940960">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-1</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
@@ -489,6 +742,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<RandomSequenceContainer Name="Grass" ID="{87C4ADFD-4683-4018-A222-AB23D95F4D06}" ShortID="1029991094">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-3</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
@@ -611,6 +871,13 @@
 											</ChildrenList>
 										</RandomSequenceContainer>
 										<RandomSequenceContainer Name="Wood" ID="{512CC2CE-E2A1-4709-892D-4E4C1A3C1D50}" ShortID="888618628">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
@@ -776,7 +1043,14 @@
 												</Sound>
 											</ChildrenList>
 										</RandomSequenceContainer>
-										<RandomSequenceContainer Name="Dirt" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}" ShortID="620307929">
+										<RandomSequenceContainer Name="Concrete" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}" ShortID="620307929">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-2</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
@@ -785,6 +1059,96 @@
 													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
 												</Reference>
 											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="Footsteps_Concrete1" ID="{8DAB9A36-9EF2-4C89-820A-48CB6CF8D6B2}" ShortID="1056889959">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Footsteps_Concrete1" ID="{9A237C6B-7ADB-4502-98EA-9EDABBC3E09E}">
+															<Language>SFX</Language>
+															<AudioFile>Footsteps_Concrete1.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="204586622"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Footsteps_Concrete1" ID="{9A237C6B-7ADB-4502-98EA-9EDABBC3E09E}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="Footsteps_Concrete2" ID="{9C511482-D11D-42FE-A328-1340046EB3FE}" ShortID="577985653">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Footsteps_Concrete2" ID="{DEB4559E-6C9A-4479-A694-31AE0598B6D7}">
+															<Language>SFX</Language>
+															<AudioFile>Footsteps_Concrete2.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="724815907"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Footsteps_Concrete2" ID="{DEB4559E-6C9A-4479-A694-31AE0598B6D7}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="Footsteps_Concrete3" ID="{89AF541F-CEC1-424A-AC37-460A0029FD53}" ShortID="862730474">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Footsteps_Concrete3" ID="{326B3D22-91DB-43F4-B536-F7AF7A70B019}">
+															<Language>SFX</Language>
+															<AudioFile>Footsteps_Concrete3.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="849450715"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Footsteps_Concrete3" ID="{326B3D22-91DB-43F4-B536-F7AF7A70B019}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="Footsteps_Concrete4" ID="{9D272D9A-C9C9-479B-9373-784148EE57D3}" ShortID="960295764">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Footsteps_Concrete4" ID="{0F2AC237-BFD4-42B3-A87F-AA1329157A94}">
+															<Language>SFX</Language>
+															<AudioFile>Footsteps_Concrete4.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="565920783"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Footsteps_Concrete4" ID="{0F2AC237-BFD4-42B3-A87F-AA1329157A94}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
 										</RandomSequenceContainer>
 									</ChildrenList>
 									<GroupingInfo>
@@ -793,7 +1157,7 @@
 												<ItemRef Name="Wood" ID="{512CC2CE-E2A1-4709-892D-4E4C1A3C1D50}"/>
 											</GroupingBehavior>
 											<GroupingBehavior>
-												<ItemRef Name="Dirt" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}"/>
+												<ItemRef Name="Concrete" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}"/>
 											</GroupingBehavior>
 											<GroupingBehavior>
 												<ItemRef Name="Grass" ID="{87C4ADFD-4683-4018-A222-AB23D95F4D06}"/>
@@ -813,9 +1177,9 @@
 												</ItemList>
 											</Grouping>
 											<Grouping>
-												<SwitchRef Name="Dirt" ID="{213656EA-2608-4275-A11A-910D58B9BFCF}"/>
+												<SwitchRef Name="Concrete" ID="{213656EA-2608-4275-A11A-910D58B9BFCF}"/>
 												<ItemList>
-													<ItemRef Name="Dirt" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}"/>
+													<ItemRef Name="Concrete" ID="{2440DFE6-287C-40D3-BB3B-E14F1E27A7DA}"/>
 												</ItemList>
 											</Grouping>
 										</GroupingList>
@@ -1108,7 +1472,7 @@
 												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-4</Value>
+														<Value>-41</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -1696,7 +2060,7 @@
 							<ChildrenList>
 								<SwitchContainer Name="Fire" ID="{6762BBF7-507B-43B8-AB26-4EADE83D1635}" ShortID="701793578">
 									<PropertyList>
-										<Property Name="3DSpatialization" Type="int16" Value="1"/>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
 										<Property Name="AttenuationDistanceScaling" Type="Real32" Value="2"/>
 										<Property Name="SwitchBehavior" Type="int16" Value="1"/>
 									</PropertyList>
