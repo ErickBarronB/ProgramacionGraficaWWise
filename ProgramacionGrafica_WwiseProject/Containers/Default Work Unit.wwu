@@ -237,6 +237,32 @@
 															</MediaIDList>
 														</AudioFileSource>
 													</ChildrenList>
+													<StateInfo>
+														<StateGroupList>
+															<StateGroupInfo>
+																<StateGroupRef Name="Location" ID="{16A3CB9D-C97B-4885-A974-0CC8994BC045}"/>
+																<StateGroupInfo Name="" ID="{EF67BD90-D395-443F-9615-013FB84F749D}" ShortID="246123782"/>
+															</StateGroupInfo>
+														</StateGroupList>
+														<CustomStateList>
+															<CustomState>
+																<StateRef Name="None" ID="{A6FD8802-16CD-4066-8595-3E1DEF46654E}"/>
+																<CustomState Name="" ID="{5B4A126F-2047-4840-82D4-280E1EF20CAE}" ShortID="117291848"/>
+															</CustomState>
+															<CustomState>
+																<StateRef Name="Indoor" ID="{E4621D8E-1549-4E75-AEB0-E07A6B959D9F}"/>
+																<CustomState Name="" ID="{80A9D229-CC92-4682-8EDB-6152577ED0C1}" ShortID="829799502">
+																	<PropertyList>
+																		<Property Name="Lowpass" Type="int16" Value="10"/>
+																	</PropertyList>
+																</CustomState>
+															</CustomState>
+															<CustomState>
+																<StateRef Name="Outdoor" ID="{97BD6312-C4A0-4EC1-8D5E-41FE522BDDB7}"/>
+																<CustomState Name="" ID="{2B581A15-3BC7-4801-8A10-524895193EF2}" ShortID="570044257"/>
+															</CustomState>
+														</CustomStateList>
+													</StateInfo>
 													<ActiveSourceList>
 														<ActiveSource Name="BirdsChirping" ID="{6895A61C-97A4-4E6E-A398-B3E46F5D3D0C}" Platform="Linked"/>
 													</ActiveSourceList>
@@ -578,6 +604,33 @@
 											</ActiveSourceList>
 										</Sound>
 									</ChildrenList>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="Location" ID="{16A3CB9D-C97B-4885-A974-0CC8994BC045}"/>
+												<StateGroupInfo Name="" ID="{1F1DBC9A-DE8B-4FB4-94E5-4FD0C7E2B286}" ShortID="204954299"/>
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="None" ID="{A6FD8802-16CD-4066-8595-3E1DEF46654E}"/>
+												<CustomState Name="" ID="{F79EEA0D-AAE7-4732-9356-04C2391779B9}" ShortID="845805629"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Indoor" ID="{E4621D8E-1549-4E75-AEB0-E07A6B959D9F}"/>
+												<CustomState Name="" ID="{34246D43-4289-486D-89FB-96C586778435}" ShortID="595120798"/>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="Outdoor" ID="{97BD6312-C4A0-4EC1-8D5E-41FE522BDDB7}"/>
+												<CustomState Name="" ID="{242544E8-2EB3-4D0E-8801-F492B410ED53}" ShortID="287195500">
+													<PropertyList>
+														<Property Name="Highpass" Type="int16" Value="8"/>
+														<Property Name="Volume" Type="Real64" Value="3"/>
+													</PropertyList>
+												</CustomState>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
 								</RandomSequenceContainer>
 							</ChildrenList>
 							<GroupingInfo>
@@ -1472,7 +1525,7 @@
 												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>-41</Value>
+														<Value>-34</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -2039,7 +2092,9 @@
 									<ChildrenList>
 										<AudioFileSource Name="RadioStatic" ID="{90B04935-236C-47AC-BA5F-39BCA5FE4BDA}">
 											<PropertyList>
-												<Property Name="LoopBegin" Type="Real64" Value="0.10935"/>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="367.184"/>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.2"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.3149"/>
 												<Property Name="LoopEnd" Type="Real64" Value="2.29626"/>
 												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 											</PropertyList>
@@ -2062,6 +2117,7 @@
 									<PropertyList>
 										<Property Name="3DSpatialization" Type="int16" Value="2"/>
 										<Property Name="AttenuationDistanceScaling" Type="Real32" Value="2"/>
+										<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="64"/>
 										<Property Name="SwitchBehavior" Type="int16" Value="1"/>
 									</PropertyList>
 									<ReferenceList>
@@ -2250,6 +2306,9 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="ButtonHover" ID="{86B580D9-A5D8-4D0C-AA21-7870AFA0C7AD}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>ButtonHover.wav</AudioFile>
 									<MediaIDList>
@@ -2281,6 +2340,28 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="ButtonPress" ID="{AB442858-7C90-4438-842D-3E01CFD1150E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ButtonHoverV2" ID="{7B1F7F64-FC47-488B-9B08-90ACD9480291}" ShortID="229648114">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{21D31B43-199D-4D58-9D10-CEE0BAF0254B}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6A397473-0361-421C-8F03-F43123B13488}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ButtonHoverV2" ID="{635448A7-727D-4F7A-B9BB-3B52DA8C1EC3}">
+									<Language>SFX</Language>
+									<AudioFile>ButtonHoverV2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="917115614"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ButtonHoverV2" ID="{635448A7-727D-4F7A-B9BB-3B52DA8C1EC3}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>

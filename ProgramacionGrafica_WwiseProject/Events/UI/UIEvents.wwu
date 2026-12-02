@@ -17,9 +17,12 @@
 				<Event Name="UI_ButtonHover" ID="{C87CACD2-BC6D-4F14-8272-72DB36589083}">
 					<ChildrenList>
 						<Action Name="" ID="{319AFA6A-9E0C-4207-9764-3219569710EC}" ShortID="322897901">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="ButtonHover" ID="{92D9DFAB-3DF6-4C28-8BA9-3DC2598EA472}" WorkUnitID="{8E178340-DBD8-4C82-B7BE-E924D0D20841}"/>
+									<ObjectRef Name="ButtonHoverV2" ID="{7B1F7F64-FC47-488B-9B08-90ACD9480291}" WorkUnitID="{8E178340-DBD8-4C82-B7BE-E924D0D20841}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
